@@ -2402,6 +2402,73 @@ One underused advantage of structured social dining is that it creates a natural
 For nights when you want more options or are in a city where none of these platforms operate, [Nearby Traveler](https://nearbytraveler.org) lets you find other travelers and locals who are free right now — which makes it useful when dinner has ended and you don't want the evening to.
 
 The dinner table is one of the most reliable places humans have ever found to get to know each other. Timeleft, Eatwith, and their local equivalents have just made it easier to find a seat.`
+  },
+  {
+    title: "The Social Solo Traveler: How to Plan a Trip Around Meeting People",
+    date: "2026-12-02",
+    slug: "social-solo-travel-plan-trip-to-meet-people",
+    description: "Social solo travel is one of 2027's biggest trends. Here's how to plan a solo trip specifically around meeting people — not just hoping it happens.",
+    body: `Most solo travel advice assumes connection is a bonus. You plan the flights, the accommodation, the itinerary — and then, if you're lucky, you meet interesting people along the way. Some trips deliver on that. A lot don't.
+
+The shift that ABTA flagged in its 2027 travel trends report is different. **Social solo travel** — going alone with the explicit intention of building connection, not just experiencing a destination — is now being treated as a distinct way of traveling. Not solo travel that might get social. Solo travel planned around being social from the start.
+
+That reframe matters more than it sounds. Here's how to actually do it.
+
+## Start With the Right Destination
+
+Not every city is equally friendly to social solo travel, and your destination choice does more work than any app or tactic will.
+
+Cities with strong backpacker infrastructure — Lisbon, Bangkok, Medellín, Chiang Mai — have social ecosystems already built in. Hostels with active common areas, run clubs that openly welcome visitors, free walking tours where the real value is the people you meet at the end. You can plug into these structures immediately, with zero social setup required.
+
+Smaller or less-traveled destinations can be richer in the long run, but they demand more effort upfront. Locals are often genuinely curious about visitors, but the infrastructure for meeting them is thinner. If you're new to social solo travel, start somewhere that makes the first 48 hours easy.
+
+Duration matters too. A weekend isn't enough time to build anything real. If meeting people is the point, [slowing down is one of the most effective strategies you can use](/blog/slow-travel-solo-meet-people). Two weeks in one city beats four nights in four cities, every time.
+
+## Build Your Social Infrastructure Before You Land
+
+The travelers who consistently meet people aren't just luckier than everyone else. They've done a small amount of work before they arrive.
+
+This doesn't mean scheduling your trip into oblivion. It means identifying two or three anchor activities that put you in a room with people who already have something in common with you. A cooking class booked in advance. A local run club that lists its meetup times online. A language exchange event that happens every Thursday. These create guaranteed social moments that don't depend on stumbling into the right hostel common room.
+
+[Booking a local class is one of the most consistently reliable ways to meet people while traveling solo](/blog/solo-travel-take-a-class-meet-people) — both locals and other visitors who are showing up with the same energy you are. The shared activity removes the awkward opener. The conversation starts itself.
+
+Beyond structured events, it's worth identifying which neighborhoods in your destination have the kind of casual street-level life that generates organic conversation. Markets, climbing gyms, shared workspace cafes, waterfront areas where people linger. Knowing where to position yourself is a strategy.
+
+## Choose Accommodation That Does Some of the Work
+
+Where you sleep shapes your entire social experience, and this is worth spending more time on than most solo travelers do.
+
+Hostels are the obvious answer, and they still deliver — especially if you choose one with organized activities rather than just a dorm and a bar. But the hostel-or-nothing assumption misses a lot. Social guesthouses, boutique hotels where the owner runs evening events, Airbnbs in shared houses where the host is genuinely present — all of these create social environments without requiring you to be in your 20s or comfortable in a dorm.
+
+If you're past the hostel phase, the playbook looks different but isn't empty. [Meeting people as a solo traveler without staying in a hostel is completely doable](/blog/solo-travel-meet-people-without-hostel) — it just requires being more intentional about where you spend your daytime hours rather than relying on accommodation to do all the work.
+
+The key question to ask when booking: **does this place create natural gathering points?** A common kitchen. A rooftop. A communal breakfast. A host who makes introductions. If the answer is no, you're not locked out of connection — you just need to get it elsewhere.
+
+## Use Real-Time Tools, Not Just Planning Tools
+
+Most solo travelers arrive well-prepared on the logistics side and completely unprepared on the social side. They have maps, restaurant lists, itineraries. What they don't have is a way to find out who else is in the city right now and also wants to meet someone.
+
+This is exactly the problem [Nearby Traveler](https://nearbytraveler.org) was built for. Open it in any city and you see travelers and locals who are available to meet right now — not scheduled events weeks out, not a dating app with a swipe mechanic, just a live view of who's free and a single tap to connect. For social solo travel specifically, it's the tool that closes the gap between wanting to meet people and actually meeting them.
+
+Pair that with Meetup for interest-based events and Couchsurfing for city meetups — particularly in places where the local Couchsurfing community is still active — and you have a genuinely useful social stack rather than just logistics apps.
+
+## Reframe What Success Looks Like
+
+One thing that derails social solo travelers early is measuring the wrong thing. The goal isn't to accumulate contacts or fill every evening. It's to have a handful of real exchanges — conversations that go somewhere, shared hours with people you'd actually want to see again.
+
+That standard is achievable in most cities within a few days if you're set up for it. It's nearly impossible if you're eating every meal alone in your room and hoping something happens on day five.
+
+It also helps to be honest about your own social wiring. If you're more introverted, [there are ways to meet people on the road that don't drain you the way hostel common rooms might](/blog/solo-travel-for-introverts-meeting-people). Smaller structured settings — a class, a guided hike, a supper club — tend to be lower-pressure than open social environments and often produce better conversations anyway.
+
+## The Mindset Shift That Makes It Work
+
+Social solo travel isn't a different genre of trip. It's the same trip with a different intention stated clearly upfront.
+
+The travelers who do this well aren't more outgoing or more experienced than everyone else. They've simply decided, before they leave, that meeting people is part of the plan — not an afterthought, not a hope, but something they've actually prepared for the same way they prepared their packing list.
+
+That decision, made before you book anything, changes every choice that follows: where you stay, how long you stay, which activities you prioritize, which tools you download. It's a small shift in framing that tends to produce a completely different kind of trip.
+
+Book a class for your third morning. Mark yourself available on the first evening. Show up to the Thursday language exchange. The rest follows from there.`
   }
 ];
 
