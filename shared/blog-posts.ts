@@ -2542,6 +2542,67 @@ Book a room with a private bathroom if your budget allows — it removes the one
 Then show up on the first evening, go to the common room, and ask whoever's there where they ate dinner last night.
 
 That one question will tell you everything you need to know about whether the space is working.`
+  },
+  {
+    title: "Solo-ish Travel: How to Go Alone and Still Meet People",
+    date: "2026-12-21",
+    slug: "solo-ish-travel-how-to-plan-it",
+    description: "Solo-ish travel is 2027's defining trip style. Here's how to plan independent travel that builds in real social connection without committing to a group tour.",
+    body: `Solo travel is having a moment. But a specific version of it is what's actually taking over: not the solitary, figure-it-out-alone kind, and not the scripted group tour kind either. Something in between. Hilton's 2027 Trends Report, backed by surveys of more than 14,000 travelers, put a name to it: **solo-ish travel**.
+
+The idea is simple. You go alone. You make all your own decisions. You move at your own pace. But you deliberately build in moments of real human connection rather than hoping they happen by accident. The trip is yours — the people you meet along the way are part of the design.
+
+If you've ever come back from a solo trip feeling slightly hollow despite seeing everything on your list, this is probably what was missing.
+
+## What Solo-ish Actually Means in Practice
+
+It doesn't mean traveling with someone. It doesn't mean booking a group tour. It means structuring your trip so that connection is likely, not just possible.
+
+Most solo travelers operate in passive mode socially — they're open to meeting people, but they don't do anything to make it happen. Solo-ish travelers flip that. They choose accommodation with common spaces. They book one or two activities that naturally put them around other people. They spend at least some evenings somewhere other than their hotel room.
+
+The trips look similar from the outside. The experience is completely different.
+
+## Choose Your Accommodation Strategically
+
+Where you sleep shapes your entire social reality for that trip. A private Airbnb in a residential neighborhood is wonderful for privacy and terrible for meeting people. A hostel dorm is the opposite. Neither is wrong — but you need to be honest about what you're choosing.
+
+The sweet spot for solo-ish travel is usually a **hostel with private rooms**, a boutique hotel with a lively bar or communal lounge, or a coliving space. You get your own space and the social infrastructure already exists around you. You don't have to work for it.
+
+If you're past the hostel phase of life, [coliving spaces are worth looking at seriously](/blog/coliving-for-solo-travelers-meet-people). The model has matured significantly — many now offer week-long stays, solid Wi-Fi, and a community that actually socializes rather than just coexists.
+
+## Build One or Two Social Anchors Into Your Itinerary
+
+Most of your trip can be as independent as you want. But one or two planned social touchpoints change everything. These are experiences where meeting people isn't a side effect — it's essentially built into the format.
+
+**Local classes** are the most reliable option. A cooking class, a ceramics workshop, a language exchange session — you spend two to three hours doing something with the same group of people, conversation emerges naturally, and you leave with at least a few names you actually remember. [Taking a class is one of the most consistently effective social strategies for solo travelers](/blog/solo-travel-take-a-class-meet-people), precisely because it removes the awkward standing-around-at-a-bar phase entirely.
+
+**Small group tours** work similarly. The key word is small. A twelve-person day hike creates the conditions for real conversation. A forty-person bus tour does not. If you're browsing activities, filter aggressively for group size.
+
+**Run clubs and local sports groups** are an underrated option, especially in bigger cities. You show up, you run with strangers for an hour, you grab a drink after. It's structured, it's low-pressure, and the shared physical experience does something socially that sitting in a bar never quite manages.
+
+## Handle the Evenings Honestly
+
+Evenings are where solo travel gets hardest. The sightseeing is done, the city is alive, and you're deciding between going out alone or staying in. Most solo travelers default to staying in more than they'd like to admit.
+
+The fix isn't forcing yourself out — it's lowering the activation energy for going. That means knowing before you arrive where you'd actually want to spend an evening, and having a way to find out if anyone else is around.
+
+[Nearby Traveler](https://nearbytraveler.org) is the most direct solution here. Open it in any city and you can see travelers and locals who are available to meet right now — not next week, not after a long message thread, right now. One tap. If the vibe works, you've got company for the evening. It's built for exactly the solo-ish scenario: you want connection, you don't want to commit to anything, and you'd rather not spend the night scrolling in your room.
+
+For a fuller look at how to structure solo evenings so they actually go somewhere, [this breakdown of what works when you're alone at night in a new city](/blog/solo-travel-evenings-not-in-a-hostel) is worth reading before you leave.
+
+## Slow Down More Than You Think You Should
+
+One of the biggest structural mistakes solo travelers make is over-scheduling. If you're in a new city every two days, you never build enough familiarity with any place to feel comfortable in it socially. You can't become a regular at a coffee shop. You can't run into the same person twice. The serendipity that makes travel feel magical requires some repetition to generate.
+
+Spending four or five days in one place instead of two creates a completely different social texture. By day three, the person behind the bar knows your order. The couple at the coworking space recognizes you. The neighborhood starts to feel like yours. This is the environment where connection actually happens — not in a city you're passing through.
+
+## Be Honest About What You Want Each Day
+
+Solo-ish travel works because it's flexible. Some days you genuinely want to be alone with a museum and your thoughts. That's legitimate. The goal isn't to maximize social contact — it's to have connection available when you want it and solitude when you need it.
+
+The mistake is treating every day the same way. Build in the social infrastructure so the option is there, then use it on the days it feels right. The days you spend entirely alone will feel better too, because you're choosing them rather than defaulting to them.
+
+Plan the structure, then let the trip happen. That's the whole thing.`
   }
 ];
 
