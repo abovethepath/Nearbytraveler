@@ -2603,6 +2603,76 @@ Solo-ish travel works because it's flexible. Some days you genuinely want to be 
 The mistake is treating every day the same way. Build in the social infrastructure so the option is there, then use it on the days it feels right. The days you spend entirely alone will feel better too, because you're choosing them rather than defaulting to them.
 
 Plan the structure, then let the trip happen. That's the whole thing.`
+  },
+  {
+    title: "Travel Solo Around a Hobby — It's How You Meet Your People",
+    date: "2027-01-01",
+    slug: "solo-travel-around-hobby-meet-people",
+    description: "Building a solo trip around a hobby or interest is the most reliable way to meet like-minded people. Here's how to plan one that actually works.",
+    body: `Most solo travel advice focuses on how to *not* feel lonely. Take a walking tour. Stay in a hostel. Say yes to everything. The advice isn't wrong, exactly — it's just generic. It works about as well as telling someone to "just be confident" when they're nervous at a party.
+
+There's a better approach. Build your trip around something you already care about, and the social side takes care of itself.
+
+This is why hobby-based travel is now being called one of 2027's defining travel trends. ABTA named social solo travel its top trend for the year. Expedia and Hilton both independently identified interest-focused trips — "Skillcations," "Hobby Hubs" — as a parallel surge. The data behind it is striking: somewhere between 68 and 88 percent of travelers say they're likely to take an interest-focused trip specifically to meet like-minded people.
+
+That's not a niche. That's the mainstream.
+
+## Why Interest-Based Travel Works So Well Socially
+
+Here's the thing about trying to meet people while traveling with no particular agenda: you're starting from zero. You have location in common and nothing else. Every conversation has to work hard to find purchase.
+
+When you're at a ceramics workshop, a trail running meetup, a jazz club jam session, or a foraging walk — you already have the hardest part handled. You have a real thing in common with everyone in the room before anyone has said a word. The conversation doesn't have to bootstrap itself from "where are you from." It starts somewhere interesting.
+
+This is also why the connections tend to run deeper and last longer. As [this piece on solo travel friendships](/blog/solo-travel-friendships-why-they-feel-intense) describes, travel bonds form unusually fast — and when you add a shared passion on top of that compressed timeline, the result is friendships that feel surprisingly real by the end of a week.
+
+The social dynamic also shifts in your favor. In a general tourist context, you're an outsider. In a hobby context, you're a peer. Locals who share your interest treat you completely differently than they treat tourists. That changes everything about the kind of access and connection you get.
+
+## Choosing the Right Hobby Anchor for Your Trip
+
+Some interests are better suited to this kind of trip than others — not because they're more worthwhile, but because they naturally generate more social surface area.
+
+**High social surface area interests** tend to involve group activities, local scenes, or skill-sharing: climbing, surfing, yoga, dance, running, cooking, pottery, language learning, music, fermentation, photography, foraging. These all involve showing up somewhere with other people and doing a thing together.
+
+**Lower surface area interests** — reading, solo hiking, sketching — can still anchor a trip beautifully, but you may need to build in deliberate social moments alongside the solitary ones. A solo sketching trip to Lisbon is wonderful. Add a weekly figure drawing session or an urban sketching meetup and it becomes something else entirely.
+
+The question to ask is: where do people who love this thing actually gather? Not a Facebook group. A physical place, a recurring event, a class, a club. If you can answer that question for your interest, you have a trip.
+
+## How to Actually Build the Trip
+
+Start with the activity, not the destination. Most people do it backwards — they pick a city and then look for things to do. Interest-based travel works better when you lead with the experience you want.
+
+If you want to learn to throw pottery, find out which cities have strong ceramics scenes and great accessible studios. If you want to surf, pick a break suited to your level and a town with a real surf culture, not just a resort with lessons. The destination follows the interest.
+
+Once you have a location, map the social infrastructure around your hobby:
+
+- **Classes and workshops** are the fastest way in. A three-hour cooking class puts you in a room with six to ten strangers who are all already engaged and open. [Taking a class is genuinely the most reliable social hack in solo travel](/blog/solo-travel-take-a-class-meet-people) — it works in a way that general socializing tips often don't.
+- **Clubs and regular meetups** give you recurring access to the same people. A run club, a climbing gym's community board, a local knitting circle — these are places where people show up consistently, which means you can build on conversations across multiple days.
+- **Festivals and events** around your interest compress a lot of like-minded people into a small time window. Going to a specialty coffee festival, a blues festival, a trail running race as a spectator or participant — these are highly efficient for meeting people fast. The post on [going to a festival alone](/blog/going-to-a-festival-alone-meet-people) gets into the mechanics of how to make those environments actually work.
+- **Online communities before you go.** Most interest communities have active forums, subreddits, or Discord servers. Post that you're visiting, ask for recommendations, say what you're into. You'll often end up with a coffee date or a training partner before you've even packed.
+
+## Staying Open Without Being Naive
+
+Meeting people through shared interests does filter for compatibility in a way that random tourist socializing doesn't. But it's still worth being thoughtful about context.
+
+For solo female travelers especially: the community around an interest is a meaningful signal, but it's not a guarantee. The same common-sense practices still apply — first meetings in public places, telling someone where you're going, having your own way home. [Nearby Traveler](https://nearbytraveler.org) is useful here because you can find other travelers and locals with overlapping interests, read their profiles before committing to anything, and connect in a context that already has some social accountability built in.
+
+For solo travelers of any kind: the hobby context makes trust-building faster and easier, but you still build it. You don't owe anyone your full schedule because they were in the same pottery class.
+
+## The Longer-Term Payoff
+
+Something happens when you travel around an interest a few times. You start to build a real network — not a collection of one-time travel acquaintances, but actual people who share something meaningful with you, scattered across different cities. The climber you met in Innsbruck. The food photographer from your Barcelona workshop. The jazz bassist who showed you the best live music spots in New Orleans.
+
+These are the connections that make future travel easier and richer. You have people to reach out to. You have local knowledge that goes beyond what any guidebook covers. You have a reason to go back.
+
+If you're trying to figure out how to structure the social side of a solo trip more broadly, [this guide to meeting people when traveling alone](/blog/how-to-meet-people-when-traveling-alone) covers the full range of approaches — hobby-based travel is one of several that actually work, and it plays well alongside the others.
+
+## One Practical Starting Point
+
+If you don't know where to begin: pick the one thing you genuinely wish you had more time for at home. The thing you search for obsessively, read about late at night, or do every weekend when life allows.
+
+Now ask: where in the world is that thing really alive? Where are the best people doing it, teaching it, celebrating it?
+
+Book a trip to go there and do it. Everything else — the connections, the conversations, the friendships — tends to follow from that one honest decision.`
   }
 ];
 
